@@ -1,5 +1,6 @@
 pydoctor-theme
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 Pydoctor Theme I use with all my Python projects.
 
@@ -20,3 +21,6 @@ Pydoctor Theme I use with all my Python projects.
     theme        = "base"
     template-dir = "pydoctor-theme"
     ```
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
